@@ -18,22 +18,29 @@ La aplicación debe ser capaz de guiar al usurio en su camino de emprendimiento 
 
 Historias de usuario:
 Como usuario quiero descubrir mi tipo de personalidad para conocer que tipo de aprendizaje, establecimiento de metas y oobjetivos junto con formas de trabajar para el desarrollo personal se adapte mejor a mi. 
+
 Como usuario quiero comprar:
 > Una suscripción para acceder a los cursos por libro que ofrece la APP
 > En caso de no tener el libro: Como usuario quiero comprar el libro (Físico) dentro de la APP para empezar mi proceso de desarrollo personal
+
 Como usuario quiero establecer el número de paginas que quiero leer diariamente para estructurar mis metas organizada y consecutivamente
+
 Como usuario quiero ver en una TO-DO list que me explique detalladamente que tengo que hacer para aplicar los conceptos aprendidos en la lectura que realice en el día 
+
 Como usuario quiero tener una sección que enseñe los cursos de o los libros que estoy leyendo para observar mi progreso
+
 Como usuario quiero escribir y publicar una reseña del libro que estoy leyendo
+
 Como usuario quiero calificar el curso que estoy realizando
+
 Como usuario quiero publicar mi experiencia para motivar o guiar a otros usuarios
 
-Riesgos
+Riesgos: 
 Al comprar el libro existen posibles inconvenientes con la entrega del mismo. 
 La calidad de los cursos son dependientes a la calidad del libro guía.
  
 
-Limitaciones
+Limitaciones:
 Posibles problemas de derechos de autor al enseñar libro de autoría ajena en una aplicación 
 Cantidad limitada de metas para aplicar lo aprendido segun la lectura. Por ejemplo que el usuario escoja leer 5 paginas diarias y que en las proximas 10 paginas se abarque un solo concepto y en consecuenciaja hay un determinado número de metas para aprender lo leido antes de que el usuario avance de seccion y/o pagina. 
 

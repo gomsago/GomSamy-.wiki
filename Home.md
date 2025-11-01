@@ -8,18 +8,27 @@ Sam-GO brinda una guía definitiva basada en libros de desarrollo personal. Dond
 Objetivos
 
 General:
-Desarrollar una Aplicación Movil que le brinde una guía definitiva de desarrollo personal basado en libros de expertos en el tema. El camino para emprender una vida de exito no será igual para todas las personas. Se te clasificara en un grupo segun tu tipo de personalidad, de esta manera habran tendrás un camino de desarrollo más adaptado a tu estilo y/o forma de trabajar, aprender y aplicar. Cada personalidad tiene un animal representativo que te guiara en tu proceso a la victoria. 
+Desarrollar una Aplicación Movil que le brinde una guía definitiva de desarrollo personal basado en libros de expertos en el tema. El camino para emprender una vida de exito no será igual para todas las personas. Se te clasificara en un grupo segun tu tipo de personalidad, de esta manera tendrás un camino de desarrollo más adaptado a tu estilo y/o forma de trabajar, aprender y aplicar. Cada personalidad tiene un animal representativo que te guiara en tu proceso a la victoria. 
 
-> Cada personalidad de la APP tendra un animal representativo que lo guie en su proceso y establecimiento de metas y objetivos. Las tres personalidades básicas para la aplicación seran: 1. El automejorador, su animal guía es el Búho (sabio, observadot y constante), esta personalidad establece objetivos dividiendo metas grandes en peuqeños pasos medibles usando rutinas, listas y registros, se ajusta en base a resultados y se enfoca en mejorar diariamente, una frase ejemplo es: “Voy a leer 10 páginas diarias durante un mes y anotar tres aprendizajes por capítulo.”. 2. El visionario, su animal guía es el León (lider, valiente y con gran propósito), su forma de estabalcer objetivos es mediante una vision inspiradora o un gran sueño definiendo metas emocionalmente poderosas usando la visualización como motor, actuando con intensidad, como ejemplo de eso: “Quiero escribir un libro que inspire a otros a mejorar su vida; este mes planearé los capítulos principales.” . 3. El conector, su animal representativo es el delfín (sociable, empático y colaborador), la personalidad conectora define metas mediante el beneficio a la comunidad, se motiva con apoyo social o emocional y sus objetivos tienden a ser flexibles y humanos, su avance lo mide mediente la reflexion emocional, por ejemplo: “Voy a aplicar lo aprendido sobre empatía hablando con calma y escuchando más en mis relaciones.”.
+>Las tres personalidades básicas para la aplicación seran: 
+
+>1. Automejorador: Su animal guía es el Búho (sabio, observador y constante), establece objetivos dividiendo metas grandes en pequeños pasos medibles, usando rutinas, listas y registros. Se ajusta en base a resultados y se enfoca en mejorar diariamente. Una frase ejemplo: “Voy a leer 10 páginas diarias durante un mes y anotar tres aprendizajes por capítulo.”. 
+
+>2. Visionario: Su animal guía es el León (lider, valiente y con gran propósito), establece objetivos mediante una vision inspiradora o un gran sueño. Define metas emocionalmente poderosas, usa la visualización como motor y actua con intensidad. Frase ejemplo: “Quiero escribir un libro que inspire a otros a mejorar su vida; este mes planearé los capítulos principales.”.
+
+>3. Conector: Su animal representativo es el delfín (sociable, empático y colaborador), la personalidad conectora define metas mediante el beneficio a la comunidad, se motiva con apoyo social o emocional y sus objetivos tienden a ser flexibles y humanos, su avance lo mide mediente la reflexion emocional, por ejemplo: “Voy a aplicar lo aprendido sobre empatía hablando con calma y escuchando más en mis relaciones.”.
+
+>4. Perezoso: Su animal representativo es el pepino de mar, esta personalidad se entiende como un modo de APP, aparece unicamente cuando el usuario no cumple los objtivos impuestos por si mismos como resultado de su falta de constancia y disciplina. El pepino de mar por medio de notificaciones recordara al usuario que su camino debe continuar y no se puede rendir. (Ejemplo: Duolingo mandando notificaciones hasta en tu funeral) 
 
 Específicos:
 Permitir al usuario onseguir el libro guía para empezar con su proceso. El libro podra comprarse desde la aplicación, de esta forma se tendra una forma de ganancia. La configuranción de objetivos diarios del usuario es vital para el funcionamiento del APP, selecciona el número diario de paginas que quieres leer, cumple con tu objetivo y se mostrara un TO-DO liss para que el usuario aplique con una guia lo aprendido en su lectura. El TO-DO list tendrá una estructura por personalidad. 
 
 Criterio de éxito:
-La aplicación debe ser capaz de guiar al usurio en su camino de emprendimiento al exito mediante la guía en la lectura y el establecimiento de metas de aplicación. La estructura de la aplicación estará en categoría de APPs sobre traking de hábitos.
 
-Historias de usuario:
-Como usuario quiero descubrir mi tipo de personalidad para conocer que tipo de aprendizaje, establecimiento de metas y oobjetivos junto con formas de trabajar para el desarrollo personal se adapte mejor a mi. 
+La aplicación debe ser capaz de guiar al usuario en su camino de emprendimiento hacia el éxito, mediante la orientación en la lectura y el establecimiento de metas aplicables. La estructura de la aplicación se enmarcará dentro de la categoría de apps de seguimiento de hábitos.
+
+Historia de usuario:
+Como usuario, quiero descubrir mi tipo de personalidad para conocer qué tipo de aprendizaje, establecimiento de metas y objetivos, junto con las formas de trabajo para el desarrollo personal, se adaptan mejor a mí.
 
 Como usuario quiero comprar:
 > Una suscripción para acceder a los cursos por libro que ofrece la APP
